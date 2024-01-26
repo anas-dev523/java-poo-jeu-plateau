@@ -46,6 +46,7 @@ N'oubliez pas d'ajouter les autres membres de votre équipe aux membres du proje
 # Journal de bord
 
 ## Semaine 1
+Elaboration du diagramme uml , reflexion sur l'aglo de la carte
 
 ## Semaine 2
 
