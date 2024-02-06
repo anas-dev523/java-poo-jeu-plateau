@@ -10,7 +10,7 @@ N'oubliez pas d'ajouter les autres membres de votre équipe aux membres du proje
 
 - CHEBBI ANAS
 - MOHAMED SALEH SALEH
-- WASSIM AZGAG
+- WASSIM AZAGAG
 - Christian-Alexandre Amichia
 
 # Sujet
@@ -44,8 +44,38 @@ N'oubliez pas d'ajouter les autres membres de votre équipe aux membres du proje
 ### Difficultés restant à résoudre
 
 # Journal de bord
+La`carte`peut être représenter comme une grille( tableau) de pièces et de rues. Chaque case de la grille peut contenir des informations sur la pièces (si présente) ou sur la rue (si présente).
+***(private)Représentations des types de cases***
+       RUE par`R`  et PIECE par`P`
+
+***(public) Methode pour générer une carte ***
+-qui renvoie un tableau (carte) de char (piece ou rue)
+-qui prend deux parametres (largeur et longueur)
+-qui fait l'initialisation de la carte avec des rues
+-En suit la creation de la carte récursivement(une methode utilisée)
+-qui place alétoirement de la pharmacie et du continental (methode)
+
+***Methode`buildCarte` récursive pour construire la carte***
+    -qui prend en parametres la carte (tableau type char) , x:int,y:int , largeur:int   et longueur:int
+    -Sa conditions d'arret de la récursivité
+    -Utiliser la methode `divide`  qui fait la division de la carte en immeubles et rues
+    -utiliser  la methode elle même`buildCarte` qui fait la  construction des immeubles de maèiere recursive
+    -Dessin des rues horizontales et verticales
+
+***Méthode pour diviser`divide`une dimension***
+-qui prend deux parametre debut(star):int et fin (end):int
+-qui redimensionne de façon aléatoire
+
+***Méthode`placeSpecialRooms`  pour placer aléatoirement la pharmacie et le continental***
+-qui prend en parametres carte (tableau type char),largeur:int et longueur:int
+-qui place la pharmacie et du continental de façon aleatoire
+    
+***Méthode pour afficher la carte***
+-qui prend en parametre une carte (tableau type char)
+
 
 ## Semaine 1
+Elaboration du diagramme uml , reflexion sur l'aglo de la carte
 
 ## Semaine 2
 
