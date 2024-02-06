@@ -1,5 +1,7 @@
 package zombicide;
 
+import java.util.Random;
+
 public  abstract  class Board {
 	protected int max_X; //maximum value for the x-coordinate
 	protected int min_Y; //Maximum value for the y-coordinate
@@ -83,6 +85,40 @@ public  abstract  class Board {
 	public boolean isDrungstoreOnTheBoard () {
 		return this.nbDrugstore==0;
 	}
+	// Recursive method to generate additional streets
+	public void generateStreets(int startX,int startY,int endX,int endY) {
+	// Base case: if the area is too small, return without adding streets
+	if((endX - startX +1 <5) || (endY - startY +1 < 5)){
+		return;
+		
+	}else {
+		// Randomly decide to generate horizontal or vertical streets
+		boolean isHorizontal= new Random().nextBoolean();
+		if(isHorizontal) {
+			int yPosition= getRandomInRange(startY +2, endY - 2);
+			for(int i=startX; i< endX; i++) {
+				cell[i][yPosition]= new Street(i, yPosition);
+				
+			}
+			generateStreets(startX,startY, endX,yPosition -1);
+			generateStreets(startX,yPosition -1,endX,endY);
+		}else {
+			int xPosition= getRandomInRange(startY +2, endY - 2);
+			for(int i=startY; i< endY; i++) {
+				cell[xPosition][i]= new Street(xPosition,i);
+				
+			}
+			generateStreets(startX,startY,xPosition -1, endY);
+			generateStreets(xPosition -1,startY,endX,endY);
+		}
+	}
+	
+}
+	
+	
+	
+	
+	
 	/*
 	 * Display the board.
 	 * This method prints the current state of the board to the console.
@@ -107,15 +143,6 @@ public  abstract  class Board {
 		System.out.println();
 		
 	}
-	
-	
-	
-	
-	
-	
-	
-	
-	
 	
 	
 	
