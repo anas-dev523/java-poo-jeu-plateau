@@ -29,7 +29,7 @@ public  abstract  class Board {
 	
 	public boolean isInBorder(Cell cell) {
 		return cell.getX()==0 || cell.getX()==this.max_X ||
-			   cell.getY()==0 || cell.getY()==this.max_Y;
+			   cell.getY()==0 || cell.getY()==this.max_Y ;
 	}
 	/*
 	 *Get the number of drungstores on the board.
