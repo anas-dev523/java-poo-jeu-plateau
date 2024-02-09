@@ -78,10 +78,12 @@ La`carte`peut être représenter comme une grille( tableau) de pièces et de rue
 Elaboration du diagramme uml , reflexion sur l'aglo de la carte
 
 ## Semaine 2
+Les diagrammes UML ont été complétés et un premier essai a été réalisé concernant l'élaboration de l'algorithme
 
 ## Semaine 3
-
+L'algorithme a été découvert après un processus d'analyse approfondie, ce qui a été suivi par la création méthodique des différentes classes nécessaires dans l'environnement de développement Eclipse
 ## Semaine 4
+"Des avancements notables ont été accomplis dans le codage des différentes classes, incluant le développement de la classe  main et de la classe de test.
 
 ## Semaine 5
 
