@@ -1,34 +1,40 @@
 package zombicide;
+import zombicide.cell.*;
 
-import java.util.ArrayList;
-import java.util.List;
+
 
 public class TrainingBoard extends Board {
 
     public TrainingBoard() {
         super(5, 5);
-        initTrainingBoard();
+
     }
 
-    private void initTrainingBoard() {
+    protected  void initBoard() {
         // Creation of streets
-        for (int x = 0; x < 5; x++) {
-            for (int y = 0; y < 5; y++) {
-                if (x == 2 || y == 2) {
-                    this.tab[x][y] = new Street(x, y);
-                } else {
-                    this.tab[x][y] = new Room(x, y);
+        for (int i = 0; i < this.max_X; i++) {
+            for (int j = 0; j < super.max_Y; j++) {
+                if (i == 2 || j == 2) {
+                    this.addCell(new Street (i,j),i,j);
+                } else  if (i==1 && j==0){
+                	this.addCell(new Continental(i,j),i,j);
+                }else if (i==4 && j==4) {
+                	this.addCell(new DrugStore(i,j),i,j);
+                }else {
+                	this.addCell(new Room(i,j),i,j);
                 }
             }
         }
-
-        // Placement 
-        this.tab[2][2] = new Sewer();
-
-        // Placement des actors
-        Actor[] actors = new Actor[4]; // 4 actors
-        for (int i = 0; i < actors.length; i++) {
-            actors[i] = new Actor(2, 2); // Placement
-        }
     }
 }
+
+        // Placement 
+        //this.tab[2][2] = new Sewer();
+
+        // Placement des actors
+       // Actor[] actors = new Actor[4]; // 4 actors
+        //for (int i = 0; i < actors.length; i++) {
+          //  actors[i] = new Actor(2, 2); // Placement
+        //}}
+
+

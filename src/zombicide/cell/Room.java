@@ -1,6 +1,8 @@
-package zombicide;
+package zombicide.cell;
+import zombicide.Item;
+import zombicide.util.StateDoor;
+import java.util.*;
 
-import java.util.ArrayList;
 
 public class Room  extends Cell{
 	
