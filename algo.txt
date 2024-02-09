@@ -1,0 +1,36 @@
+Algorithme GenererCarte(largeur: entier, longueur: entier) -> tableau de caractères
+    Déclarer carte: tableau de caractères
+    Pour chaque case dans carte
+        carte[case] ← 'P'  // Initialisation avec des pièces
+    Fin Pour
+
+
+Algorithme Diviser(carte: tableau de caractères, x: entier, y: entier, largeur: entier, longueur: entier)
+    Si largeur < 5 OU longueur < 5
+        Retourner  // Condition d'arrêt : on ne peut plus diviser
+    Fin Si
+    Appeler DiviserVerticalement(carte, x, y, largeur, longueur)  // Division verticale
+    Appeler DiviserHorizontalement(carte, x, y, largeur, longueur)  // Division horizontale
+    Appeler Diviser(carte, x, y, largeur/2, longueur/2)  // Division récursive (partie supérieure gauche)
+    Appeler Diviser(carte, x + largeur/2, y, largeur/2, longueur/2)  // Division récursive (partie supérieure droite)
+    Appeler Diviser(carte, x, y + longueur/2, largeur/2, longueur/2)  // Division récursive (partie inférieure gauche)
+    Appeler Diviser(carte, x + largeur/2, y + longueur/2, largeur/2, longueur/2)  // Division récursive (partie inférieure droite)
+
+Algorithme DiviserVerticalement(carte: tableau de caractères, x: entier, y: entier, largeur: entier, longueur: entier)
+    // Division verticale aléatoire
+    // (Implémentation de la division verticale)
+
+Algorithme DiviserHorizontalement(carte: tableau de caractères, x: entier, y: entier, largeur: entier, longueur: entier)
+    // Division horizontale aléatoire
+    // (Implémentation de la division horizontale)
+
+Algorithme ConstruireImmeubles(carte: tableau de caractères, x: entier, y: entier, largeur: entier, longueur: entier)
+    // Construction des immeubles (remplissage des cases avec 'P')
+    // (Implémentation de la construction des immeubles)
+
+// Méthode PlacerPharmacieEtContinental pour le placement aléatoire de la pharmacie et du continental
+// (Implémentation du placement aléatoire)
+
+// Méthode AfficherCarte pour afficher la carte
+// (Implémentation de l'affichage de la carte)
+
