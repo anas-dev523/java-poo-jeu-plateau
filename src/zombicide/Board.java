@@ -2,13 +2,17 @@ package zombicide;
 
 import java.util.Random;
 
+import zombicide.cell.*;
+
+
 public  abstract  class Board {
 	protected int max_X; //maximum value for the x-coordinate
-	protected int min_Y; //Maximum value for the y-coordinate
+	protected int max_Y; //Maximum value for the y-coordinate
 	protected Cell [][] tab; // 2D array representing the board
 	protected int nbDrugstore ; // Number of drugstore on  the board
 	protected int nbContinental; // Number of continental stores on the board
-	private Object max_Y;
+	private Random random;
+	
 	
 	/**
 	 * Constructor for creating a Board object with specified dimensions.
@@ -17,9 +21,9 @@ public  abstract  class Board {
 	 */
 	public Board (int max_X , int max_Y) {
 		this.max_X=max_X;
-		this.min_Y=max_Y;
+		this.max_Y=max_Y;
 		this.tab= new Cell [max_X][max_Y];
-		initBoard(max_X,max_Y);
+		initBoard();
 	}
 	/*
 	 * Check if a cell is on the border of the board.
@@ -28,8 +32,7 @@ public  abstract  class Board {
 	 */
 	
 	public boolean isInBorder(Cell cell) {
-		return cell.getX()==0 || cell.getX()==this.max_X ||
-			   cell.getY()==0 || cell.getY()==this.max_Y ;
+		return cell.getX()==0 || cell.getX()==this.max_X || cell.getY()==0 || cell.getY()==this.max_Y ;
 	}
 	/*
 	 *Get the number of drungstores on the board.
@@ -51,7 +54,7 @@ public  abstract  class Board {
 	/*
 	 * Initialize the  board .
 	 */
-	protected abstract void initBoard(int x,int y);
+	protected  abstract void initBoard() ;
 	
 	/*
 	 * Get the cell at the specified coordinates.
@@ -76,7 +79,7 @@ public  abstract  class Board {
 	 * @return the total number of cells on the board.
 	 */
 	public int getNbOfCells() {
-		return this.max_X*this.min_Y;
+		return this.max_X*this.max_Y;
 	}
 	/*
 	 * Verify if we can put another Continental cell on the board.
@@ -85,6 +88,17 @@ public  abstract  class Board {
 	public boolean isDrungstoreOnTheBoard () {
 		return this.nbDrugstore==0;
 	}
+	
+	public int  getRandomInRange(int min ,int max) {
+		if(min >= max) {
+			return min;
+		}
+		return random.nextInt((max - min )+1) + min ;
+	}
+	
+	
+	
+	
 	// Recursive method to generate additional streets
 	public void generateStreets(int startX,int startY,int endX,int endY) {
 	// Base case: if the area is too small, return without adding streets
@@ -97,7 +111,7 @@ public  abstract  class Board {
 		if(isHorizontal) {
 			int yPosition= getRandomInRange(startY +2, endY - 2);
 			for(int i=startX; i< endX; i++) {
-				cell[i][yPosition]= new Street(i, yPosition);
+				this.tab[i][yPosition]= new Street(i, yPosition);
 				
 			}
 			generateStreets(startX,startY, endX,yPosition -1);
@@ -105,7 +119,7 @@ public  abstract  class Board {
 		}else {
 			int xPosition= getRandomInRange(startY +2, endY - 2);
 			for(int i=startY; i< endY; i++) {
-				cell[xPosition][i]= new Street(xPosition,i);
+				this.tab[xPosition][i]= new Street(xPosition,i);
 				
 			}
 			generateStreets(startX,startY,xPosition -1, endY);
@@ -126,17 +140,17 @@ public  abstract  class Board {
 	public void display () {
 		System.out.println();
 		for(int i=0;i<this.max_X;i++) {
-			for(int j=0; j<this.min_Y; j++) {
+			for(int j=0; j<this.max_Y; j++) {
 				System.out.print("+---");
 			}
 			System.out.println("+");
-			for(int j=0;j<this.min_Y ; j++) {
+			for(int j=0;j<this.max_Y ; j++) {
 				System.out.print("| " + this.tab[i][j].toString() + " ");
 			}
 			System.out.println("|");
 			
 		}
-		for(int j=0;j<this.min_Y ; j++) {
+		for(int j=0;j<this.max_Y ; j++) {
 			System.out.print("+--- ");
 		}
 		System.out.println("+");
