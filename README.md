@@ -42,11 +42,9 @@ Compilation des Tests:
 >
 
 Exécuter des Tests:
-
 >
 `../l2s4-projet-2024$ java -jar testprojet.jar  zombicide.CellTest `
 >
-
 Exécuter du programme :
 >
 `../l2s4-projet-2024$ java  zombicide.zombicideMain int int  `
@@ -54,13 +52,10 @@ Exécuter du programme :
  Création  d'un jar executable 
  >
 `../l2s4-projet-2024$ jar cvfe zombicide.jar  zombicide.zombicideMain  -C classes zombicide `
->
 
 Exécuter du fichier jar:
-
 >
 `../l2s4-projet-2024$ java -jar   zombicide.jar`
->
 
 ## Livrable 2
 
