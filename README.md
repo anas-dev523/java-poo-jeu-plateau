@@ -26,36 +26,15 @@ N'oubliez pas d'ajouter les autres membres de votre équipe aux membres du proje
 ### Atteinte des objectifs
 
 ### Difficultés restant à résoudre
-Pour générer la Documentation,il falait executer le code:
->
-`../l2s4-projet-2024$ javac -d docs src/zombicide/*.java `
+Compilation
 
->
+javac zombicideMain.java
 
-Compilation:
->
-`../l2s4-projet-2024$ javac -d classes src/zombicide/*.java`
->
-Compilation des Tests:
->
-`../l2s4-projet-2024$ javac -classpath testprojet.jar test/zombicide/*.java`
->
+Execution
 
-Exécuter des Tests:
->
-`../l2s4-projet-2024$ java -jar testprojet.jar  zombicide.CellTest `
->
-Exécuter du programme :
->
-`../l2s4-projet-2024$ java  zombicide.zombicideMain int int  `
->
- Création  d'un jar executable 
- >
-`../l2s4-projet-2024$ jar cvfe zombicide.jar  zombicide.zombicideMain  -C classes zombicide `
+java zombicideMain
 
-Exécuter du fichier jar:
->
-`../l2s4-projet-2024$ java -jar   zombicide.jar`
+
 
 ## Livrable 2
 
