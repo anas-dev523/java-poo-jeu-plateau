@@ -1,4 +1,5 @@
-import java.util.Random;
+package zombicide;
+
 
 public class TrainingBoard extends Board {
 

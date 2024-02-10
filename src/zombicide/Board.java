@@ -1,4 +1,7 @@
+package zombicide;
+import zombicide.cell.*;
 import java.util.Random;
+
 
 public class Board {
     protected int max_X; //maximum value for the x-coordinate
@@ -130,7 +133,7 @@ public class Board {
     public void placePharmacyAndContinental() {
         int pharmacyX = getRandomInRange(1, max_X - 2);
         int pharmacyY = getRandomInRange(1, max_Y - 2);
-        tab[pharmacyX][pharmacyY] = new Pharmacy(pharmacyX, pharmacyY);
+        tab[pharmacyX][pharmacyY] = new DrugStore(pharmacyX, pharmacyY);
         nbDrugstore++;
 
         int continentalX = getRandomInRange(1, max_X - 2);
