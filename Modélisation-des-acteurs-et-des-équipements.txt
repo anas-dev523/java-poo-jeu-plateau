@@ -1,0 +1,26 @@
+Acteurs (Survivants et Zombies):
+Survivants:
+Chaque survivant peut être représenté par une fiche avec les informations suivantes :
+Nom du survivant
+Niveau d’expertise: Initialement à 0, augmente d’un point à chaque fois qu’il tue un zombie.
+Points de vie: Initialement à 5. Diminue lorsqu’il est attaqué par un zombie.
+Emplacement actuel: Zone (rue ou pièce) où se trouve le survivant.
+Équipement en main: Arme ou objet qu’il tient prêt à l’usage.
+Sac à dos: Liste d’équipements ramassés (maximum 5).
+Les survivants peuvent effectuer des actions telles que se déplacer, attaquer, fouiller une pièce, etc.
+Leur niveau d’expertise détermine les actions supplémentaires qu’ils peuvent effectuer à chaque tour.
+Zombies:
+Chaque zombie peut être représenté par une fiche avec les informations suivantes :
+Type de zombie: Walker, Runner, Balaise ou Abomination.
+Points de vie: Dépend du type de zombie.
+Emplacement actuel: Zone où se trouve le zombie.
+Les zombies se déplacent vers les zones les plus bruyantes et attaquent les survivants.
+Ils ont différents niveaux de force et de résistance en fonction de leur type.
+Équipements:
+Les équipements peuvent être représentés par des cartes ou des jetons.
+Chaque équipement a des caractéristiques telles que :
+Nom de l’équipement
+Valeur de dégât: L’impact de l’arme lors d’une attaque.
+Portée: Distance à laquelle l’arme peut toucher des cibles (dans la même pièce, à distance, etc.).
+Effets spéciaux: Par exemple, certaines armes peuvent soigner, augmenter la portée, etc.
+Les survivants peuvent ramasser des équipements en fouillant les pièces.
