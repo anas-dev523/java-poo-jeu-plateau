@@ -57,7 +57,7 @@ java zombicideMain
 # Journal de bord
 
 Nous avons discuter sur l'algo de la carte ainsi que le UML .
-
+```
 Algorithme GenererCarte(largeur: entier, longueur: entier) -> tableau de caractères
     Déclarer carte: tableau de caractères
     Pour chaque case dans carte
@@ -93,8 +93,7 @@ Algorithme ConstruireImmeubles(carte: tableau de caractères, x: entier, y: enti
 
 // Méthode AfficherCarte pour afficher la carte
 // (Implémentation de l'affichage de la carte)
-
-
+```
 
 
 ## Semaine 1
