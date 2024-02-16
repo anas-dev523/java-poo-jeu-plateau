@@ -7,6 +7,7 @@ Procédure GénérerCarte(longueur, largeur)
     Pour chaque rue dans le plateauDeJeu:
         OuvrirPortes(rue) // Ouvrir les portes des rues
 
+
 FinProcédure
 
 Procédure PlacerZonesSpeciales()

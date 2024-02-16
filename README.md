@@ -11,7 +11,6 @@ N'oubliez pas d'ajouter les autres membres de votre équipe aux membres du proje
 - CHEBBI ANAS
 - MOHAMED SALEH SALEH
 - WASSIM AZAGAG
-
 - Christian-Alexandre Amichia
 
 # Sujet
